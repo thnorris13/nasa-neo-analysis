@@ -12,3 +12,8 @@ A collection of computational astrophysics reviews, telemetry datasets, and clos
 - **Language**: Python (Jupyter / Google Colab)
 - **Libraries**: Pandas, Matplotlib, Seaborn, Astropy, Requests
 - **Data Source**: NASA Near-Earth Object Web Service (NeoWs) API
+
+### November 2026 Monthly Review & Synthesis (`Nov 1–29, 2026`)
+- **Notebook:** [`November_2026_NASA_Near_Earth_Object_(NEO)_Monthly_Review_&_Synthesis.ipynb`](November_2026_NASA_Near_Earth_Object_(NEO)_Monthly_Review_&_Synthesis.ipynb)
+- **Consolidated Dataset:** [`neo_telemetry_2026_11_monthly.csv`](neo_telemetry_2026_11_monthly.csv) (`161` Earth close approaches; `19` PHAs)
+- **Visual Summary:** [`neo_monthly_2026_11_summary.png`](neo_monthly_2026_11_summary.png)
