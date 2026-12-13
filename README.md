@@ -17,3 +17,13 @@ A collection of computational astrophysics reviews, telemetry datasets, and clos
 - **Notebook:** [`November_2026_NASA_Near_Earth_Object_(NEO)_Monthly_Review_&_Synthesis.ipynb`](November_2026_NASA_Near_Earth_Object_(NEO)_Monthly_Review_&_Synthesis.ipynb)
 - **Consolidated Dataset:** [`neo_telemetry_2026_11_monthly.csv`](neo_telemetry_2026_11_monthly.csv) (`161` Earth close approaches; `19` PHAs)
 - **Visual Summary:** [`neo_monthly_2026_11_summary.png`](neo_monthly_2026_11_summary.png)
+
+### December 2026 Week 1 Telemetry Analysis (`Dec 1–6, 2026`)
+- **Notebook:** [`NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_1_(December_1–6,_2026).ipynb`](NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_1_(December_1–6,_2026).ipynb)
+- **Dataset:** [`neo_telemetry_2026_12_01_to_06.csv`](neo_telemetry_2026_12_01_to_06.csv) (`33` Earth close approaches; `5` PHAs — led by `(2019 XF2)` at `3.09 LD`, `(2018 VB1)` at `25.92 km/s`, and `(2002 JQ9)` at `~610.30 m` diameter)
+- **Visual Summary:** [`neo_scatter_2026_12_01_to_06.png`](neo_scatter_2026_12_01_to_06.png)
+
+### December 2026 Week 2 Telemetry Analysis (`Dec 7–13, 2026`)
+- **Notebook:** [`NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_2_(December_7–13,_2026).ipynb`](NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_2_(December_7–13,_2026).ipynb)
+- **Dataset:** [`neo_telemetry_2026_12_07_to_13.csv`](neo_telemetry_2026_12_07_to_13.csv) (`33` Earth close approaches; `3` PHAs — led by `(2010 VQ)` at `4.56 LD`, `(2017 YA7)` at `29.87 km/s`, and `(2008 JY30)` at `~720.35 m` diameter)
+- **Visual Summary:** [`neo_scatter_2026_12_07_to_13.png`](neo_scatter_2026_12_07_to_13.png)
