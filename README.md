@@ -27,3 +27,8 @@ A collection of computational astrophysics reviews, telemetry datasets, and clos
 - **Notebook:** [`NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_2_(December_7–13,_2026).ipynb`](NASA_Near_Earth_Object_Telemetry_Analysis_—_Week_2_(December_7–13,_2026).ipynb)
 - **Dataset:** [`neo_telemetry_2026_12_07_to_13.csv`](neo_telemetry_2026_12_07_to_13.csv) (`33` Earth close approaches; `3` PHAs — led by `(2010 VQ)` at `4.56 LD`, `(2017 YA7)` at `29.87 km/s`, and `(2008 JY30)` at `~720.35 m` diameter)
 - **Visual Summary:** [`neo_scatter_2026_12_07_to_13.png`](neo_scatter_2026_12_07_to_13.png)
+
+### December 2026 Week 3 Telemetry Analysis (`Dec 14–20, 2026`)
+- **Notebook:** [`NASA_Near_Earth_Object_(NEO)_Telemetry_Analysis_—_December_2026,_Week_3.ipynb`](NASA_Near_Earth_Object_(NEO)_Telemetry_Analysis_—_December_2026,_Week_3.ipynb)
+- **Dataset:** [`neo_data_2026-12-14_to_2026-12-20.csv`](neo_data_2026-12-14_to_2026-12-20.csv) (`40` Earth close approaches; `6` PHAs — led by `(2018 FQ4)` at `16.67 LD` overall, `(2018 LG16)` at `51.83 LD` / `~422.2 m` PHA, `(2011 YL63)` at `36.31 km/s`, and `(2007 WB5)` at `648.0 m` mean diameter)
+- **Visual Summary:** [`neo_telemetry_2026-12-14_to_2026-12-20.png`](neo_telemetry_2026-12-14_to_2026-12-20.png)
